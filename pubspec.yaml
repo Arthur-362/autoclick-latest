@@ -1,0 +1,42 @@
+name: autoclick
+description: "АвтоКлик — приложение для подбора и заказа шин, дисков и автозапчастей"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Supabase (PostgreSQL + Realtime) — облачная база каталога и заказов
+  # с синхронизацией в реальном времени.
+  supabase_flutter: ^2.10.0
+
+  # Хранение выбранной марки авто ("Гараж") между запусками
+  shared_preferences: ^2.2.3
+
+  # Форматирование цен
+  intl: ^0.19.0
+
+  # Воспроизведение звука (рёв мотора при старте)
+  audioplayers: ^6.1.0
+
+  # Управление состоянием корзины и авторизации
+  provider: ^6.1.2
+
+  # Выбор фото из галереи
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sounds/
